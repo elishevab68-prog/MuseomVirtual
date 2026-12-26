@@ -1,0 +1,24 @@
+C:\Users\ABCXY\Desktop\פרויקט דוטנט\MuseumEntities\bin\Debug\net10.0\MuseumEntities.deps.json
+C:\Users\ABCXY\Desktop\פרויקט דוטנט\MuseumEntities\bin\Debug\net10.0\MuseumEntities.dll
+C:\Users\ABCXY\Desktop\פרויקט דוטנט\MuseumEntities\bin\Debug\net10.0\MuseumEntities.pdb
+C:\Users\ABCXY\Desktop\פרויקט דוטנט\MuseumEntities\obj\Debug\net10.0\MuseumEntities.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ABCXY\Desktop\פרויקט דוטנט\MuseumEntities\obj\Debug\net10.0\MuseumEntities.AssemblyInfoInputs.cache
+C:\Users\ABCXY\Desktop\פרויקט דוטנט\MuseumEntities\obj\Debug\net10.0\MuseumEntities.AssemblyInfo.cs
+C:\Users\ABCXY\Desktop\פרויקט דוטנט\MuseumEntities\obj\Debug\net10.0\MuseumEntities.csproj.CoreCompileInputs.cache
+C:\Users\ABCXY\Desktop\פרויקט דוטנט\MuseumEntities\obj\Debug\net10.0\MuseumEntities.dll
+C:\Users\ABCXY\Desktop\פרויקט דוטנט\MuseumEntities\obj\Debug\net10.0\refint\MuseumEntities.dll
+C:\Users\ABCXY\Desktop\פרויקט דוטנט\MuseumEntities\obj\Debug\net10.0\MuseumEntities.pdb
+C:\Users\ABCXY\Desktop\פרויקט דוטנט\MuseumEntities\obj\Debug\net10.0\ref\MuseumEntities.dll
+C:\Users\ABCXY\Desktop\פרויקט דוטנט\MuseumEntities\obj\Debug\net10.0\MuseumEn.C7312AF9.Up2Date
+C:\Users\ABCXY\Documents\.NetCore\Project\Client\Client_WPF\MuseumEntities\bin\Debug\net10.0\MuseumEntities.deps.json
+C:\Users\ABCXY\Documents\.NetCore\Project\Client\Client_WPF\MuseumEntities\bin\Debug\net10.0\MuseumEntities.dll
+C:\Users\ABCXY\Documents\.NetCore\Project\Client\Client_WPF\MuseumEntities\bin\Debug\net10.0\MuseumEntities.pdb
+C:\Users\ABCXY\Documents\.NetCore\Project\Client\Client_WPF\MuseumEntities\obj\Debug\net10.0\MuseumEntities.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ABCXY\Documents\.NetCore\Project\Client\Client_WPF\MuseumEntities\obj\Debug\net10.0\MuseumEntities.AssemblyInfoInputs.cache
+C:\Users\ABCXY\Documents\.NetCore\Project\Client\Client_WPF\MuseumEntities\obj\Debug\net10.0\MuseumEntities.AssemblyInfo.cs
+C:\Users\ABCXY\Documents\.NetCore\Project\Client\Client_WPF\MuseumEntities\obj\Debug\net10.0\MuseumEntities.csproj.CoreCompileInputs.cache
+C:\Users\ABCXY\Documents\.NetCore\Project\Client\Client_WPF\MuseumEntities\obj\Debug\net10.0\MuseumEntities.dll
+C:\Users\ABCXY\Documents\.NetCore\Project\Client\Client_WPF\MuseumEntities\obj\Debug\net10.0\refint\MuseumEntities.dll
+C:\Users\ABCXY\Documents\.NetCore\Project\Client\Client_WPF\MuseumEntities\obj\Debug\net10.0\MuseumEntities.pdb
+C:\Users\ABCXY\Documents\.NetCore\Project\Client\Client_WPF\MuseumEntities\obj\Debug\net10.0\ref\MuseumEntities.dll
+C:\Users\ABCXY\Documents\.NetCore\Project\Client\Client_WPF\MuseumEntities\obj\Debug\net10.0\MuseumEn.C7312AF9.Up2Date

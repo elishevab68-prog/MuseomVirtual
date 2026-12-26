@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path=".gitignore" />
+  </Folder>
+  <Project Path="Client_WPF/Client_WPF.csproj" />
+  <Project Path="MuseumEntities/MuseumEntities.csproj" />
+</Solution>
